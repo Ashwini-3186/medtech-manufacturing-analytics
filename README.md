@@ -266,5 +266,3 @@ git push -u origin main
 - Add **Docker** & `docker-compose.yml` for one-command deployment.
 - Extend alerting with email/Slack notifications for `CRITICAL` severity quality events.
 - Incorporate predictive maintenance modeling once historical sensor/vibration telemetry is available.
-#   m e d t e c h - m a n u f a c t u r i n g - a n a l y t i c s  
- 
