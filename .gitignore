@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & secrets (never commit local credentials)
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Local data & SQLite DB (keep directory structure with .gitkeep)
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
